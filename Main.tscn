@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://dh0rwppmbn1u1"]
+
+[ext_resource type="Script" uid="uid://s5ugrpk4rfw4" path="res://addons/cardboard_vr/scripts/cardboard_vr_camera.gd" id="1_glv2v"]
+[ext_resource type="Script" uid="uid://ctjj1ce5srlxv" path="res://player.gd" id="1_r0du0"]
+[ext_resource type="PackedScene" uid="uid://bw35ggxtxekph" path="res://Comedor2.blend" id="2_uu6xs"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_r0du0"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r0du0"]
+
+[node name="Node3D" type="Node3D" unique_id=824113828]
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1361444549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9922271, 6.2674623)
+script = ExtResource("1_r0du0")
+
+[node name="CardboardVRCamera3D" type="Camera3D" parent="Player" unique_id=1111859091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.062360525)
+script = ExtResource("1_glv2v")
+UseGysroscope = false
+metadata/_custom_type_script = "uid://s5ugrpk4rfw4"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1574004261]
+shape = SubResource("SphereShape3D_r0du0")
+
+[node name="Comedor2" parent="." unique_id=1475449769 instance=ExtResource("2_uu6xs")]
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=582414906]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19890213, 1.3648589, -5.706226)
+use_collision = true
+size = Vector3(14.403717, 0.14160156, 2.2060547)
+material = SubResource("StandardMaterial3D_r0du0")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=2036418667]
+transform = Transform3D(-0.015480421, 0, 0.9998802, 0, 1, 0, -0.9998802, 0, -0.015480421, -6.303096, 1.356833, 0.35329998)
+use_collision = true
+size = Vector3(14.217102, 0.14160156, 2.2060547)
+material = SubResource("StandardMaterial3D_r0du0")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=1622136176]
+transform = Transform3D(-0.015480421, 0, 0.9998802, 0, 1, 0, -0.9998802, 0, -0.015480421, 5.807047, 1.3649045, 0.25782514)
+use_collision = true
+size = Vector3(14.669128, 0.14160156, 2.2060547)
+material = SubResource("StandardMaterial3D_r0du0")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=904665114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16799927, 1.356415, 6.4039397)
+use_collision = true
+size = Vector3(14.314636, 0.14160156, 2.2060547)
+material = SubResource("StandardMaterial3D_r0du0")
